@@ -74,7 +74,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Silent Users](./practice/sql/silent-users) | SQL | Medium | 2026-08-29 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-08-28 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-08-26 |
-| [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Medium | 2026-08-26 |
+| [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Easy | 2026-08-26 |
 | [The Self-Portrait Number](./practice/python/the-self-portrait-number) | Python | Easy | 2026-08-26 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-08-25 |
 | [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-08-22 |
