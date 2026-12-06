@@ -2,7 +2,7 @@
 
 *Top spenders in one region.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/where_the_money_pools)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/where_the_money_pools)
 
 ## How it went
 
