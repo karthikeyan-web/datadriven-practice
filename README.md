@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [The Tag Order](./practice/sql/the-tag-order) | SQL | Hard | 2026-11-04 |
 | [Memory-Heavy Pods](./practice/spark/memory-heavy-pods) | Spark | Easy | 2026-11-03 |
 | [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-11-03 |
-| [Top Performing Models](./practice/spark/top-performing-models) | Spark | Easy | 2026-10-26 |
+| [Top Performing Models](./practice/spark/top-performing-models) | Spark | Medium | 2026-10-26 |
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-10-26 |
 | [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Easy | 2026-10-25 |
 | [Views by Content Type](./practice/spark/views-by-content-type) | Spark | Easy | 2026-10-24 |
