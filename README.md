@@ -137,7 +137,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Auth Endpoints](./practice/sql/auth-endpoints) | SQL | Easy | 2026-06-06 |
 | [The Runaway Leader](./practice/python/the-runaway-leader) | Python | Easy | 2026-05-29 |
 | [The Squeeze](./practice/python/the-squeeze) | Python | Easy | 2026-05-28 |
-| [Char Profile](./practice/python/char-profile) | Python | Medium | 2026-05-23 |
+| [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-05-23 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-05-23 |
 | [Normalize Name](./practice/python/normalize-name) | Python | Easy | 2026-05-19 |
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-05-19 |
