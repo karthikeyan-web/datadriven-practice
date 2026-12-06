@@ -128,7 +128,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-12 |
 | [Transaction Timeline](./practice/sql/transaction-timeline) | SQL | Medium | 2026-07-09 |
 | [Threads Excluding User](./practice/sql/threads-excluding-user) | SQL | Easy | 2026-07-08 |
-| [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Easy | 2026-07-05 |
+| [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-07-05 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-07-01 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-07-01 |
 | [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Medium | 2026-07-01 |
