@@ -52,7 +52,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-10-13 |
 | [CPU Utilization Summary](./practice/spark/cpu-utilization-summary) | Spark | Easy | 2026-10-11 |
 | [CPU Utilization Summary](./practice/sql/cpu-utilization-summary) | SQL | Easy | 2026-10-11 |
-| [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Easy | 2026-10-11 |
+| [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-10-11 |
 | [Daily and Weekly Active Users](./practice/spark/daily-and-weekly-active-users) | Spark | Medium | 2026-10-10 |
 | [Clean Cache CDN Edges](./practice/spark/clean-cache-cdn-edges) | Spark | Easy | 2026-10-10 |
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-10-10 |
