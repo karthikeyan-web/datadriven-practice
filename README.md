@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Easy | 2026-12-02 |
 | [Where the Money Pools](./practice/spark/where-the-money-pools) | Spark | Medium | 2026-12-01 |
 | [Where the Money Pools](./practice/sql/where-the-money-pools) | SQL | Medium | 2026-12-01 |
-| [Ad Revenue by Age Bucket](./practice/spark/ad-revenue-by-age-bucket) | Spark | Medium | 2026-11-30 |
+| [Ad Revenue by Age Bucket](./practice/spark/ad-revenue-by-age-bucket) | Spark | Easy | 2026-11-30 |
 | [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Easy | 2026-11-30 |
 | [Tokens With Non-Read Scope Prefix](./practice/spark/tokens-with-non-read-scope-prefix) | Spark | Easy | 2026-11-21 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-11-21 |
