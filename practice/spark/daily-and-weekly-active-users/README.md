@@ -2,7 +2,7 @@
 
 *Sessions pile up all day. People are what the growth team counts.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/daily_and_weekly_active_users)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/daily_and_weekly_active_users)
 
 ## How it went
 
