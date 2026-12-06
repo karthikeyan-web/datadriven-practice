@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [High-Value Electronics](./practice/spark/high-value-electronics) | Spark | Easy | 2026-11-11 |
 | [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Easy | 2026-11-11 |
 | [Status Report](./practice/sql/status-report) | SQL | Easy | 2026-11-10 |
-| [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Medium | 2026-11-08 |
+| [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Hard | 2026-11-08 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
 | [Verify Commit ID Uniqueness](./practice/spark/verify-commit-id-uniqueness) | Spark | Easy | 2026-11-06 |
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-11-06 |
