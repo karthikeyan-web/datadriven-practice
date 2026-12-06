@@ -2,7 +2,7 @@
 
 *The accounts driving the top line.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/whale_watch)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/whale_watch)
 
 ## How it went
 
