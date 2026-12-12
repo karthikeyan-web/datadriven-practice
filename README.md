@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Cart Sizes](./practice/sql/cart-sizes) | SQL | Easy | 2026-12-12 |
 | [Cloud Bill](./practice/spark/cloud-bill) | Spark | Easy | 2026-12-12 |
 | [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-12-12 |
 | [Peak Spending Month](./practice/spark/peak-spending-month) | Spark | Easy | 2026-12-12 |
