@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Two-Way Street](./practice/sql/two-way-street) | SQL | Medium | 2026-12-22 |
 | [Top 3 Revenue Months](./practice/sql/top-3-revenue-months) | SQL | Easy | 2026-12-20 |
 | [Suspected Bot Sessions](./practice/spark/suspected-bot-sessions) | Spark | Medium | 2026-12-16 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-12-13 |
