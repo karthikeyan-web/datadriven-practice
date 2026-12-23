@@ -94,7 +94,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Easy | 2026-08-26 |
 | [The Self-Portrait Number](./practice/python/the-self-portrait-number) | Python | Easy | 2026-08-26 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-08-25 |
-| [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-08-22 |
+| [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-08-22 |
 | [Where Things Landed](./practice/sql/where-things-landed) | SQL | Medium | 2026-08-21 |
 | [The Ones Worth Paging](./practice/sql/the-ones-worth-paging) | SQL | Easy | 2026-08-21 |
 | [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-08-21 |
