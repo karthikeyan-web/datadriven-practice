@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-14 |
 | [Deep Pockets](./practice/spark/deep-pockets) | Spark | Easy | 2026-11-12 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-11-12 |
-| [High-Value Electronics](./practice/spark/high-value-electronics) | Spark | Hard | 2026-11-11 |
+| [The Holiday Top Shelf](./practice/spark/the-holiday-top-shelf) | Spark | Hard | 2026-11-11 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-11 |
 | [Status Report](./practice/sql/status-report) | SQL | Medium | 2026-11-10 |
 | [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Hard | 2026-11-08 |
