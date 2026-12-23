@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-08 |
 | [Once and Only Once](./practice/spark/once-and-only-once) | Spark | Medium | 2026-12-06 |
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
-| [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-12-06 |
+| [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-12-06 |
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-12-04 |
 | [Below the Line](./practice/spark/below-the-line) | Spark | Easy | 2026-12-03 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-12-03 |
