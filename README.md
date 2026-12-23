@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-23 |
 | [Two-Way Street](./practice/sql/two-way-street) | SQL | Medium | 2026-12-22 |
 | [Top 3 Revenue Months](./practice/sql/top-3-revenue-months) | SQL | Easy | 2026-12-20 |
 | [Gone in Seconds](./practice/spark/gone-in-seconds) | Spark | Medium | 2026-12-16 |
