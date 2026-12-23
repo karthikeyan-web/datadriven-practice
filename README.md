@@ -72,7 +72,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-10-11 |
 | [Here Today](./practice/spark/here-today) | Spark | Medium | 2026-10-10 |
 | [Clean Cache CDN Edges](./practice/spark/clean-cache-cdn-edges) | Spark | Easy | 2026-10-10 |
-| [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-10-10 |
+| [Page Not Found](./practice/sql/page-not-found) | SQL | Easy | 2026-10-10 |
 | [A Low Bar](./practice/spark/a-low-bar) | Spark | Easy | 2026-10-10 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-10-10 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-10-08 |
