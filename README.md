@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Once and Only Once](./practice/spark/once-and-only-once) | Spark | Medium | 2026-12-06 |
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
 | [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-12-06 |
-| [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-12-04 |
+| [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-12-04 |
 | [Below the Line](./practice/spark/below-the-line) | Spark | Easy | 2026-12-03 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-12-03 |
 | [Whale Watch](./practice/spark/whale-watch) | Spark | Medium | 2026-12-02 |
