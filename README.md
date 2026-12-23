@@ -54,7 +54,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Top Performing Models](./practice/spark/top-performing-models) | Spark | Medium | 2026-10-26 |
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-10-26 |
 | [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Easy | 2026-10-25 |
-| [Views by Content Type](./practice/spark/views-by-content-type) | Spark | Easy | 2026-10-24 |
+| [In Plain View](./practice/spark/in-plain-view) | Spark | Easy | 2026-10-24 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-24 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-22 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-10-22 |
