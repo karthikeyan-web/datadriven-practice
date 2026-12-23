@@ -52,7 +52,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Rough Landings](./practice/spark/rough-landings) | Spark | Medium | 2026-11-04 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
 | [Memory-Heavy Pods](./practice/spark/memory-heavy-pods) | Spark | Easy | 2026-11-03 |
-| [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-11-03 |
+| [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-11-03 |
 | [Good Enough to Ship](./practice/spark/good-enough-to-ship) | Spark | Medium | 2026-10-26 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-10-26 |
 | [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-10-25 |
