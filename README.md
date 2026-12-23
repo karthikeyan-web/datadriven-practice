@@ -64,7 +64,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-10-18 |
 | [Top Metric Values](./practice/spark/top-metric-values) | Spark | Easy | 2026-10-17 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
-| [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-10-13 |
+| [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
 | [CPU Utilization Summary](./practice/spark/cpu-utilization-summary) | Spark | Easy | 2026-10-11 |
 | [CPU Utilization Summary](./practice/sql/cpu-utilization-summary) | SQL | Easy | 2026-10-11 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-10-11 |
