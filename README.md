@@ -71,7 +71,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Daily and Weekly Active Users](./practice/spark/daily-and-weekly-active-users) | Spark | Medium | 2026-10-10 |
 | [Clean Cache CDN Edges](./practice/spark/clean-cache-cdn-edges) | Spark | Easy | 2026-10-10 |
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-10-10 |
-| [Cheapest Cost Per Region](./practice/spark/cheapest-cost-per-region) | Spark | Easy | 2026-10-10 |
+| [A Low Bar](./practice/spark/a-low-bar) | Spark | Easy | 2026-10-10 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-10-10 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-10-08 |
 | [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-09-28 |
