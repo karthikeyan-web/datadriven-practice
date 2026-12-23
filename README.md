@@ -63,7 +63,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Pilot Season](./practice/spark/pilot-season) | Spark | Easy | 2026-10-22 |
 | [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-10-22 |
 | [Making the Menu](./practice/spark/making-the-menu) | Spark | Easy | 2026-10-21 |
-| [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-10-18 |
+| [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-10-18 |
 | [Top Metric Values](./practice/spark/top-metric-values) | Spark | Easy | 2026-10-17 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
