@@ -139,7 +139,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-07-19 |
 | [The Shape of a User](./practice/sql/the-shape-of-a-user) | SQL | Medium | 2026-07-19 |
 | [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-07-18 |
-| [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-07-17 |
+| [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-07-17 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-12 |
 | [Transaction Timeline](./practice/sql/transaction-timeline) | SQL | Easy | 2026-07-09 |
 | [Threads Excluding User](./practice/sql/threads-excluding-user) | SQL | Easy | 2026-07-08 |
