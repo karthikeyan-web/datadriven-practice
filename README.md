@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-12-13 |
 | [Trouble in the Fleet](./practice/spark/trouble-in-the-fleet) | Spark | Easy | 2026-12-13 |
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-12-13 |
-| [Cart Sizes](./practice/sql/cart-sizes) | SQL | Easy | 2026-12-12 |
+| [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Easy | 2026-12-12 |
 | [Cloud Bill](./practice/spark/cloud-bill) | Spark | Easy | 2026-12-12 |
 | [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-12-12 |
 | [Heavy Weather](./practice/spark/heavy-weather) | Spark | Easy | 2026-12-12 |
