@@ -145,7 +145,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Threads Excluding User](./practice/sql/threads-excluding-user) | SQL | Easy | 2026-07-08 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-07-05 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-07-01 |
-| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-07-01 |
+| [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-07-01 |
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-07-01 |
 | [Low Latency API Calls](./practice/sql/low-latency-api-calls) | SQL | Easy | 2026-06-25 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-06-18 |
