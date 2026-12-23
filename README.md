@@ -123,7 +123,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-08-01 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-08-01 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-08-01 |
-| [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-08-01 |
+| [Front of the Store](./practice/sql/front-of-the-store) | SQL | Easy | 2026-08-01 |
 | [Category Buyers](./practice/sql/category-buyers) | SQL | Easy | 2026-08-01 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-08-01 |
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-08-01 |
