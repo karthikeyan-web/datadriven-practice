@@ -82,7 +82,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-09-18 |
 | [Also Known As](./practice/sql/also-known-as) | SQL | Easy | 2026-09-13 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-09-13 |
-| [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-09-13 |
+| [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-09-13 |
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-09-12 |
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-09-11 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-09-01 |
