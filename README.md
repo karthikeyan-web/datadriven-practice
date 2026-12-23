@@ -43,7 +43,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Status Report](./practice/sql/status-report) | SQL | Medium | 2026-11-10 |
 | [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Hard | 2026-11-08 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
-| [Verify Commit ID Uniqueness](./practice/spark/verify-commit-id-uniqueness) | Spark | Easy | 2026-11-06 |
+| [Phantom Engineers](./practice/spark/phantom-engineers) | Spark | Easy | 2026-11-06 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-11-06 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-11-05 |
 | [Content Type Distribution](./practice/spark/content-type-distribution) | Spark | Easy | 2026-11-04 |
