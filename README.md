@@ -80,7 +80,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-09-27 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-09-26 |
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-09-18 |
-| [Find Deploy Authors](./practice/sql/find-deploy-authors) | SQL | Easy | 2026-09-13 |
+| [Also Known As](./practice/sql/also-known-as) | SQL | Easy | 2026-09-13 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-09-13 |
 | [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-09-13 |
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-09-12 |
