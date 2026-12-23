@@ -48,7 +48,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Phantom Engineers](./practice/spark/phantom-engineers) | Spark | Easy | 2026-11-06 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-11-06 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-11-05 |
-| [Content Type Distribution](./practice/spark/content-type-distribution) | Spark | Easy | 2026-11-04 |
+| [The Balanced Calendar](./practice/spark/the-balanced-calendar) | Spark | Easy | 2026-11-04 |
 | [Rough Landings](./practice/spark/rough-landings) | Spark | Medium | 2026-11-04 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
 | [Memory-Heavy Pods](./practice/spark/memory-heavy-pods) | Spark | Easy | 2026-11-03 |
