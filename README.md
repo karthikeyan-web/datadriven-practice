@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Cart Sizes](./practice/sql/cart-sizes) | SQL | Easy | 2026-12-12 |
 | [Cloud Bill](./practice/spark/cloud-bill) | Spark | Easy | 2026-12-12 |
 | [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-12-12 |
-| [Peak Spending Month](./practice/spark/peak-spending-month) | Spark | Easy | 2026-12-12 |
+| [Heavy Weather](./practice/spark/heavy-weather) | Spark | Easy | 2026-12-12 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-12-12 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-08 |
 | [Once and Only Once](./practice/spark/once-and-only-once) | Spark | Medium | 2026-12-06 |
