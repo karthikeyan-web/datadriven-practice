@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Gone in Seconds](./practice/spark/gone-in-seconds) | Spark | Medium | 2026-12-16 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-12-13 |
 | [Server With Most Errors](./practice/spark/server-with-most-errors) | Spark | Easy | 2026-12-13 |
-| [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Easy | 2026-12-13 |
+| [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-12-13 |
 | [Cart Sizes](./practice/sql/cart-sizes) | SQL | Easy | 2026-12-12 |
 | [Cloud Bill](./practice/spark/cloud-bill) | Spark | Easy | 2026-12-12 |
 | [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-12-12 |
