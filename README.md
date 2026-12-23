@@ -98,7 +98,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-08-21 |
 | [Trim Search Terms Left](./practice/sql/trim-search-terms-left) | SQL | Easy | 2026-08-20 |
 | [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Medium | 2026-08-20 |
-| [The Word Flipper](./practice/python/the-word-flipper) | Python | Easy | 2026-08-15 |
+| [The Last Word](./practice/python/the-last-word) | Python | Easy | 2026-08-15 |
 | [Validate Email](./practice/python/validate-email) | Python | Medium | 2026-08-15 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-08-14 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-08-14 |
