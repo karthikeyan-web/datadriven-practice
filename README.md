@@ -132,7 +132,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [The Minutes Tracker](./practice/python/the-minutes-tracker) | Python | Easy | 2026-07-31 |
 | [The Letter Frequency Map](./practice/python/the-letter-frequency-map) | Python | Easy | 2026-07-31 |
 | [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-07-31 |
-| [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-07-30 |
+| [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-07-30 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-07-29 |
 | [Merge Counters](./practice/python/merge-counters) | Python | Easy | 2026-07-27 |
 | [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-07-27 |
