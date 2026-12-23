@@ -76,7 +76,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [A Low Bar](./practice/spark/a-low-bar) | Spark | Easy | 2026-10-10 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-10-10 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-10-08 |
-| [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-09-28 |
+| [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-09-28 |
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-09-27 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-09-26 |
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-09-18 |
