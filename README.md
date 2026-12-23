@@ -115,7 +115,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-08-06 |
 | [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Medium | 2026-08-05 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-08-04 |
-| [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-08-03 |
+| [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-08-03 |
 | [Downhill From Here](./practice/python/downhill-from-here) | Python | Easy | 2026-08-03 |
 | [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-08-03 |
 | [The Ones That Come Back](./practice/python/the-ones-that-come-back) | Python | Easy | 2026-08-03 |
