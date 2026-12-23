@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-12-12 |
 | [Peak Spending Month](./practice/spark/peak-spending-month) | Spark | Easy | 2026-12-12 |
 | [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-12-12 |
-| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-08 |
+| [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-08 |
 | [Once and Only Once](./practice/spark/once-and-only-once) | Spark | Medium | 2026-12-06 |
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
 | [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-12-06 |
