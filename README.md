@@ -55,7 +55,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-11-03 |
 | [Good Enough to Ship](./practice/spark/good-enough-to-ship) | Spark | Medium | 2026-10-26 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-10-26 |
-| [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Easy | 2026-10-25 |
+| [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-10-25 |
 | [In Plain View](./practice/spark/in-plain-view) | Spark | Easy | 2026-10-24 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-24 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-22 |
