@@ -116,7 +116,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Medium | 2026-08-05 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-08-04 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-08-03 |
-| [Sort Descending](./practice/python/sort-descending) | Python | Easy | 2026-08-03 |
+| [Downhill From Here](./practice/python/downhill-from-here) | Python | Easy | 2026-08-03 |
 | [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-08-03 |
 | [The Ones That Come Back](./practice/python/the-ones-that-come-back) | Python | Easy | 2026-08-03 |
 | [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-08-01 |
