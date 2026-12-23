@@ -120,7 +120,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-08-01 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-08-01 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-08-01 |
-| [Product Name Letter Replace](./practice/sql/product-name-letter-replace) | SQL | Easy | 2026-08-01 |
+| [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-08-01 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-08-01 |
 | [Category Buyers](./practice/sql/category-buyers) | SQL | Easy | 2026-08-01 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-08-01 |
