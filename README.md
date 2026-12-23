@@ -112,7 +112,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-08-08 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-08-07 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-08-07 |
-| [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-08-06 |
+| [The Wrong Month](./practice/sql/the-wrong-month) | SQL | Medium | 2026-08-06 |
 | [Screen Presence](./practice/sql/screen-presence) | SQL | Medium | 2026-08-05 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-08-04 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-08-03 |
