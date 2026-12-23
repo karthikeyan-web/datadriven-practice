@@ -117,7 +117,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-08-04 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-08-03 |
 | [Downhill From Here](./practice/python/downhill-from-here) | Python | Easy | 2026-08-03 |
-| [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-08-03 |
+| [Nothing to Declare](./practice/python/nothing-to-declare) | Python | Medium | 2026-08-03 |
 | [The Ones That Come Back](./practice/python/the-ones-that-come-back) | Python | Easy | 2026-08-03 |
 | [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-08-01 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-08-01 |
