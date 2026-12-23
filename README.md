@@ -131,7 +131,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [The Letter Frequency Map](./practice/python/the-letter-frequency-map) | Python | Easy | 2026-07-31 |
 | [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-07-31 |
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-07-30 |
-| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-07-29 |
+| [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-07-29 |
 | [Merge Counters](./practice/python/merge-counters) | Python | Easy | 2026-07-27 |
 | [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-07-27 |
 | [Batch Job Performance Tiers](./practice/sql/batch-job-performance-tiers) | SQL | Easy | 2026-07-24 |
