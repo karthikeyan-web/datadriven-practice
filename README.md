@@ -59,7 +59,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-22 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-10-22 |
 | [Content Types by Creator](./practice/spark/content-types-by-creator) | Spark | Easy | 2026-10-22 |
-| [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-10-22 |
+| [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-10-22 |
 | [Making the Menu](./practice/spark/making-the-menu) | Spark | Easy | 2026-10-21 |
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-10-18 |
 | [Top Metric Values](./practice/spark/top-metric-values) | Spark | Easy | 2026-10-17 |
