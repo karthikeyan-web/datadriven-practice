@@ -108,7 +108,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Early 2026 Data Pipelines](./practice/sql/early-year-data-pipelines) | SQL | Easy | 2026-08-09 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-08-08 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-08-08 |
-| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-08-07 |
+| [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-08-07 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-08-07 |
 | [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-08-06 |
 | [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Medium | 2026-08-05 |
