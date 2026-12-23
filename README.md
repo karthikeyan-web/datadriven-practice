@@ -119,7 +119,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Sort Descending](./practice/python/sort-descending) | Python | Easy | 2026-08-03 |
 | [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-08-03 |
 | [The Ones That Come Back](./practice/python/the-ones-that-come-back) | Python | Easy | 2026-08-03 |
-| [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-08-01 |
+| [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-08-01 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-08-01 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-08-01 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-08-01 |
