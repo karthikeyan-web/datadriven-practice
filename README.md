@@ -138,7 +138,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-07-27 |
 | [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-07-24 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-07-19 |
-| [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-07-19 |
+| [Last Things First](./practice/python/last-things-first) | Python | Easy | 2026-07-19 |
 | [The Shape of a User](./practice/sql/the-shape-of-a-user) | SQL | Medium | 2026-07-19 |
 | [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-07-18 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-07-17 |
