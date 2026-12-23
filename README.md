@@ -100,7 +100,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Medium | 2026-08-20 |
 | [The Last Word](./practice/python/the-last-word) | Python | Easy | 2026-08-15 |
 | [Validate Email](./practice/python/validate-email) | Python | Medium | 2026-08-15 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-08-14 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-08-14 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-08-14 |
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-08-11 |
 | [DQ Fail Rate by Table](./practice/sql/dq-fail-rate-by-table) | SQL | Medium | 2026-08-10 |
