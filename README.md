@@ -65,7 +65,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Making the Menu](./practice/spark/making-the-menu) | Spark | Easy | 2026-10-21 |
 | [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-10-18 |
 | [Top Metric Values](./practice/spark/top-metric-values) | Spark | Easy | 2026-10-17 |
-| [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
+| [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-10-17 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
 | [CPU Utilization Summary](./practice/spark/cpu-utilization-summary) | Spark | Easy | 2026-10-11 |
 | [CPU Utilization Summary](./practice/sql/cpu-utilization-summary) | SQL | Easy | 2026-10-11 |
