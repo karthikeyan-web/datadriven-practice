@@ -140,7 +140,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-07-19 |
 | [Last Things First](./practice/python/last-things-first) | Python | Easy | 2026-07-19 |
 | [The Shape of a User](./practice/sql/the-shape-of-a-user) | SQL | Medium | 2026-07-19 |
-| [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-07-18 |
+| [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-07-18 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-07-17 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-12 |
 | [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-07-09 |
