@@ -68,7 +68,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-10-17 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
 | [Idle Hands](./practice/spark/idle-hands) | Spark | Easy | 2026-10-11 |
-| [CPU Utilization Summary](./practice/sql/cpu-utilization-summary) | SQL | Easy | 2026-10-11 |
+| [Idle Hands](./practice/sql/idle-hands) | SQL | Easy | 2026-10-11 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-10-11 |
 | [Here Today](./practice/spark/here-today) | Spark | Medium | 2026-10-10 |
 | [Page Not Found](./practice/spark/page-not-found) | Spark | Easy | 2026-10-10 |
