@@ -105,7 +105,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-08-14 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-08-14 |
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-08-11 |
-| [DQ Fail Rate by Table](./practice/sql/dq-fail-rate-by-table) | SQL | Medium | 2026-08-10 |
+| [Table Manners](./practice/sql/table-manners) | SQL | Medium | 2026-08-10 |
 | [The Secret Twins](./practice/python/the-secret-twins) | Python | Medium | 2026-08-09 |
 | [Worse Than Nothing](./practice/sql/worse-than-nothing) | SQL | Easy | 2026-08-09 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-08-08 |
