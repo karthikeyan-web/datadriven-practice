@@ -144,7 +144,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-07-17 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-12 |
 | [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-07-09 |
-| [Threads Excluding User](./practice/sql/threads-excluding-user) | SQL | Easy | 2026-07-08 |
+| [Somebody Wrote Back](./practice/sql/somebody-wrote-back) | SQL | Easy | 2026-07-08 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-07-05 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-07-01 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-07-01 |
