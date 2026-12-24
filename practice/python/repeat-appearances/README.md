@@ -1,8 +1,8 @@
-# The Letter Frequency Map
+# Repeat Appearances
 
-*Count every character in the string and report the results.*
+*Mississippi only needed one M*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_letter_frequency_map)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/repeat_appearances)
 
 ## How it went
 
