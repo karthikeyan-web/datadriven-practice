@@ -88,7 +88,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-09-01 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-08-31 |
 | [Room to Land](./practice/sql/room-to-land) | SQL | Easy | 2026-08-30 |
-| [Silent Users](./practice/sql/silent-users) | SQL | Medium | 2026-08-29 |
+| [Never Went Looking](./practice/sql/never-went-looking) | SQL | Medium | 2026-08-29 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-08-28 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-08-26 |
 | [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Easy | 2026-08-26 |
