@@ -1,8 +1,8 @@
-# Normalize Name
+# Separated at Signup
 
-*Names are messy. Standardize them.*
+*Caps lock gave her a twin*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/normalize_name)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/separated_at_signup)
 
 ## How it went
 

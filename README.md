@@ -156,7 +156,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [The Squeeze](./practice/python/the-squeeze) | Python | Hard | 2026-05-28 |
 | [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-05-23 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-05-23 |
-| [Normalize Name](./practice/python/normalize-name) | Python | Easy | 2026-05-19 |
+| [Separated at Signup](./practice/python/separated-at-signup) | Python | Easy | 2026-05-19 |
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-05-19 |
 
 <!-- datadriven:index:end -->
