@@ -135,7 +135,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-07-30 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-07-29 |
 | [Merge Counters](./practice/python/merge-counters) | Python | Easy | 2026-07-27 |
-| [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-07-27 |
+| [Never Just One](./practice/sql/never-just-one) | SQL | Medium | 2026-07-27 |
 | [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-07-24 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-07-19 |
 | [Last Things First](./practice/python/last-things-first) | Python | Easy | 2026-07-19 |
