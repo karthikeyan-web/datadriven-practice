@@ -101,7 +101,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-08-20 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-08-20 |
 | [The Last Word](./practice/python/the-last-word) | Python | Easy | 2026-08-15 |
-| [Validate Email](./practice/python/validate-email) | Python | Medium | 2026-08-15 |
+| [Return to Sender](./practice/python/return-to-sender) | Python | Medium | 2026-08-15 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-08-14 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-08-14 |
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-08-11 |
