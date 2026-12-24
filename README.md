@@ -131,7 +131,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [The Mirror Image](./practice/python/the-mirror-image) | Python | Easy | 2026-07-31 |
 | [Sweat Equity](./practice/python/sweat-equity) | Python | Easy | 2026-07-31 |
 | [The Letter Frequency Map](./practice/python/the-letter-frequency-map) | Python | Easy | 2026-07-31 |
-| [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-07-31 |
+| [Repeat Offender](./practice/python/repeat-offender) | Python | Easy | 2026-07-31 |
 | [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-07-30 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-07-29 |
 | [Under Two Roofs](./practice/python/under-two-roofs) | Python | Easy | 2026-07-27 |
