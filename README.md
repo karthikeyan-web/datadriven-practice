@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-12-13 |
 | [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Easy | 2026-12-12 |
 | [Cloud Bill](./practice/spark/cloud-bill) | Spark | Easy | 2026-12-12 |
-| [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-12-12 |
+| [On Whose Account](./practice/sql/on-whose-account) | SQL | Easy | 2026-12-12 |
 | [Heavy Weather](./practice/spark/heavy-weather) | Spark | Easy | 2026-12-12 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-12-12 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-08 |
