@@ -97,7 +97,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-08-22 |
 | [Where Things Landed](./practice/sql/where-things-landed) | SQL | Medium | 2026-08-21 |
 | [The Ones Worth Paging](./practice/sql/the-ones-worth-paging) | SQL | Easy | 2026-08-21 |
-| [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-08-21 |
+| [Beyond Words and Pictures](./practice/sql/beyond-words-and-pictures) | SQL | Medium | 2026-08-21 |
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-08-20 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-08-20 |
 | [The Last Word](./practice/python/the-last-word) | Python | Easy | 2026-08-15 |
