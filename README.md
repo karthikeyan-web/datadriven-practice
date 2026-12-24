@@ -129,7 +129,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-08-01 |
 | [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Easy | 2026-07-31 |
 | [The Mirror Image](./practice/python/the-mirror-image) | Python | Easy | 2026-07-31 |
-| [The Minutes Tracker](./practice/python/the-minutes-tracker) | Python | Easy | 2026-07-31 |
+| [Sweat Equity](./practice/python/sweat-equity) | Python | Easy | 2026-07-31 |
 | [The Letter Frequency Map](./practice/python/the-letter-frequency-map) | Python | Easy | 2026-07-31 |
 | [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-07-31 |
 | [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-07-30 |
