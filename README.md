@@ -142,7 +142,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [The Shape of a User](./practice/sql/the-shape-of-a-user) | SQL | Medium | 2026-07-19 |
 | [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-07-18 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-07-17 |
-| [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-12 |
+| [Faint Pulse](./practice/sql/faint-pulse) | SQL | Easy | 2026-07-12 |
 | [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-07-09 |
 | [Somebody Wrote Back](./practice/sql/somebody-wrote-back) | SQL | Easy | 2026-07-08 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-07-05 |
