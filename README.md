@@ -149,7 +149,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-07-01 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-07-01 |
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-07-01 |
-| [Low Latency API Calls](./practice/sql/low-latency-api-calls) | SQL | Easy | 2026-06-25 |
+| [Quick to Answer](./practice/sql/quick-to-answer) | SQL | Easy | 2026-06-25 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-06-18 |
 | [Held at the Door](./practice/sql/held-at-the-door) | SQL | Easy | 2026-06-06 |
 | [The Runaway Leader](./practice/python/the-runaway-leader) | Python | Easy | 2026-05-29 |
