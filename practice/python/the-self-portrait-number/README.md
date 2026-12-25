@@ -1,6 +1,6 @@
 # The Self-Portrait Number
 
-*Some numbers describe themselves perfectly.*
+*153 fell in love with itself*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_self_portrait_number)
 
