@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Understudies](./practice/sql/the-understudies) | SQL | Easy | 2026-12-25 |
 | [Many Receipts, Few Faces](./practice/spark/many-receipts-few-faces) | Spark | Easy | 2026-12-23 |
 | [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-23 |
 | [Two-Way Street](./practice/sql/two-way-street) | SQL | Medium | 2026-12-22 |
