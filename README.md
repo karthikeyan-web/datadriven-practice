@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/primal_dolphin_5126), comm
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Before the Cleaners Come](./practice/spark/before-the-cleaners-come) | Spark | Easy | 2026-12-25 |
 | [Before the Cleaners Come](./practice/sql/before-the-cleaners-come) | SQL | Easy | 2026-12-25 |
 | [Background Noise](./practice/spark/background-noise) | Spark | Easy | 2026-12-25 |
 | [Background Noise](./practice/sql/background-noise) | SQL | Easy | 2026-12-25 |
